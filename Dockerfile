@@ -12,8 +12,6 @@ COPY src ./src
 COPY tsconfig.json ./
 RUN npm run build
 
-RUN npm prune --omit=dev
-
 FROM apify/actor-node-playwright-chrome:20 AS runtime
 
 WORKDIR /usr/src/app
