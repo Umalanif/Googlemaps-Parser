@@ -1,0 +1,28 @@
+)]}'
+[
+  [
+    "wrapper",
+    [
+      "noise",
+      [1, 2, 3]
+    ]
+  ],
+  [
+    null,
+    "ChIJ41gbb8sFdkgRLlm9Bbzg_Oo",
+    "CONDOR DENT DENTISTAS LATINOS, ESPAÑOLES Y PORTUGUESES",
+    "Dental clinic",
+    ["1", "Holles House", "London SW15 3NH", "United Kingdom"],
+    [null, null, null, null, 51.4697026],
+    [null, null, null, null, null, -0.1114797],
+    [null, null, null, null, null, null, null, null, 4.8],
+    ["http://www.condordent.co.uk/"],
+    [null, null, null, null, null, null, null, 324],
+    [null, "+44 7445 408884"]
+  ],
+  [
+    null,
+    "not-a-place",
+    "Noise"
+  ]
+]

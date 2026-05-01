@@ -1,0 +1,32 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "sqlite"
+}
+
+model Place {
+  placeId      String  @id
+  name         String
+  category     String?
+  rating       Float?
+  reviewsCount Int?
+  phone        String?
+  website      String?
+  lat          Float
+  lng          Float
+  address      String?
+  emails       Email[]
+}
+
+model Email {
+  id        Int    @id @default(autoincrement())
+  address   String
+  placeId   String
+  sourceUrl String
+  place     Place  @relation(fields: [placeId], references: [placeId], onDelete: Cascade)
+
+  @@unique([address, placeId, sourceUrl])
+  @@index([placeId])
+}

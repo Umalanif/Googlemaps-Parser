@@ -1,0 +1,9 @@
+# Keep the Docker build context small and deterministic
+node_modules
+dist
+storage
+dev.db
+.git
+.github
+npm-debug.log*
+.env
